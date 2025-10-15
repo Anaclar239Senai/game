@@ -1,0 +1,75 @@
+/* resources/css/game.css */
+/* Estilos base do seu jogo mantidos */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    overflow-x: hidden;
+}
+
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, #1a1a2e, #16213e, #0f3460);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Adicione todos os estilos do seu CSS original aqui */
+/* ... seus estilos existentes ... */
+
+/* Novos estilos para Laravel */
+.character-preview {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+.character-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    border: 3px solid;
+}
+
+.character-avatar.fogo { border-color: #ff6b35; background: rgba(255,107,53,0.2); }
+.character-avatar.agua { border-color: #4a90e2; background: rgba(74,144,226,0.2); }
+.character-avatar.terra { border-color: #8b4513; background: rgba(139,69,19,0.2); }
+.character-avatar.ar { border-color: #87ceeb; background: rgba(135,206,235,0.2); }
+
+.player-info {
+    background: rgba(0,0,0,0.5);
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+.name-input {
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #007acc;
+    border-radius: 5px;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    width: 300px;
+    text-align: center;
+}
+
+.card.selected {
+    transform: scale(1.05);
+    border-color: #007acc !important;
+    box-shadow: 0 0 15px rgba(0,122,204,0.5);
+}
